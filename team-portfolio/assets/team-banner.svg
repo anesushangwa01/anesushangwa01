@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Anesu and Panashe — Software development, together</title>
+  <desc id="desc">Shared portfolio. Web applications, mobile products, and business systems.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b32"/><stop offset="1" stop-color="#1b3155"/></linearGradient></defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <path d="M960 0v320M1040 0v320M1120 0v320M900 80h300M900 160h300M900 240h300" stroke="#405777" opacity=".35"/>
+  <rect x="52" y="48" width="10" height="28" rx="5" fill="#57ddc0"/>
+  <text x="80" y="69" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#9cebd9">SHARED PORTFOLIO</text>
+  <text x="52" y="153" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#fff">Anesu &amp; Panashe</text>
+  <text x="54" y="205" font-family="Arial, sans-serif" font-size="28" fill="#d6e1f2">Software development, together.</text>
+  <text x="54" y="268" font-family="Arial, sans-serif" font-size="19" fill="#aebfd8">WEB APPLICATIONS   /   MOBILE PRODUCTS   /   BUSINESS SYSTEMS</text>
+  <circle cx="1040" cy="160" r="62" fill="#14263f" stroke="#57ddc0" stroke-width="2"/>
+  <text x="1040" y="175" text-anchor="middle" font-family="monospace" font-size="44" fill="#57ddc0">&lt;/&gt;</text>
+</svg>
